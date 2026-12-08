@@ -5,20 +5,20 @@
 class Bilt < Formula
   desc "Build and install your Bilt app on your iPhone"
   homepage "https://bilt.me"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.2.0/bilt-cli_darwin_amd64.tar.gz"
-      sha256 "ad14b206501a14ecd8e8d65e4b4675bb7d5b25b00b719806c58a91be29e9f280"
+      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.3.0/bilt-cli_darwin_amd64.tar.gz"
+      sha256 "ae622e0a8b9b4b32eb06542485ae1701ea8d30c29a93c6494838c3910865d0ee"
 
       define_method(:install) do
         bin.install "bilt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.2.0/bilt-cli_darwin_arm64.tar.gz"
-      sha256 "f6937204e650c45685b2178a767a4dbecd553e8b1a6c03ef8b1db645b13b2bc3"
+      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.3.0/bilt-cli_darwin_arm64.tar.gz"
+      sha256 "365fc3732f1ad3500b6ec61bf234d08b5b86ae07d639d9225153993927cf7e34"
 
       define_method(:install) do
         bin.install "bilt"
@@ -28,15 +28,15 @@ class Bilt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.2.0/bilt-cli_linux_amd64.tar.gz"
-      sha256 "ef3023ac3f6f07029e1118918ff7a5275b01fe53bee142a051e89b24e32e3b62"
+      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.3.0/bilt-cli_linux_amd64.tar.gz"
+      sha256 "d32c2453e3b9b51e25ebb5a75e889cde54a79711d2a8940e03c9d4d2d10642c5"
       define_method(:install) do
         bin.install "bilt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.2.0/bilt-cli_linux_arm64.tar.gz"
-      sha256 "6b6d80964269dc62870d0d7ee70d135135d19a28881084fcf7ed2cd59e1ef980"
+      url "https://github.com/buildingapplications/bilt-cli/releases/download/v0.3.0/bilt-cli_linux_arm64.tar.gz"
+      sha256 "751471997faf9a8c5e3391e11db69ecccec33211a83f960e099b38ab07feb0e7"
       define_method(:install) do
         bin.install "bilt"
       end
